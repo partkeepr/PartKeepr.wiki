@@ -38,12 +38,12 @@ The [Shackspace](http://www.shackspace.de) has built a very nice system, take a 
 
 Feel free to add.
 
-### Storage Location Naming
+### Storage Location Naming and Organizing
 
 PartKeepr does not restrict how you name or organize your storage locations. However, there are a few hints which can make your life easier:
 
 * Label your storage locations with a specific system. Use a prefix and numbers for them. For example, you can use Axxxx, where A is a specific kind of containers and xxxx a number for all boxes. You can see how we do this at RaumZeitLabor [here](http://raumzeitlabor.de/wiki/Datei:E_Ecke_158_Kisten.jpg)
-* Avoid putting similar parts into the same box. This might sound strange, but the more "chaos" you have in a box, the easier it is to find parts. Imagine you have a box which has 5 types of resistors; you would need to pick up each of them and read them. On the other hand, if you have a box which only has one resistor type, one pot type and some other parts, it's easy to identify which one you are looking for.
+* Avoid putting similar parts into the same box. This might sound strange, but the more "chaos" you have in a box, the easier it is to find parts. PartKeepr tells you in which box the part is in - so imagine you have a box which has 5 types of resistors; you would need to pick up each of them and read them. On the other hand, if you have a box which only has one resistor type, one pot type and some other parts, it's easy to identify which one you are looking for.
 * Avoid labeling a box with their actual contents. If you do that, you will eventually skip the database for retrieving parts, and forget about updating the stock levels. However, printing an inlay for the box is OK, because the inlay will only be visible if you actually pick up the box, which will only happen if you looked up the box in the database.
 
 ## Stock Levels
