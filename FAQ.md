@@ -22,7 +22,23 @@ There are probably as many methods of parts management as people doing it. Many 
 
 ### General advices on storage locations
 
-In general
+In general, you will want to use storage locations where you don't waste much space - that applies also if you don't wish to use any software to manage your parts. Since if you have only 2 or 3 huge boxes and put everything into them, you'll be lost soon and PartKeepr can't help you much.
+
+### Sources for great boxes
+
+#### Germany
+
+We recommend the [H1](http://www.pollin.de/shop/t/MzI5OTA5OTk-/Werkstatt/Werkstattbedarf/Sortimentskaesten/Sortimentskaesten_H1.html) or [H2](http://www.pollin.de/shop/t/NDI5OTA5OTk-/Werkstatt/Werkstattbedarf/Sortimentskaesten/Sortimentskaesten_H2.html) boxes from [Pollin](http://www.pollin.de) - they are available with different subdivisions. We use the [H1 boxes](http://raumzeitlabor.de/wiki/Datei:E_Ecke_158_Kisten.jpg), because we need lots of them, and they are cheaper than the H2 boxes but have a bit less space).
+
+An alternative would be a drawer box like [this one](http://www.conrad.de/ce/de/product/813112/WERKSTATT-MAGAZIN-60-SCHUBLADEN/1514010&ref=list) or [that one](http://www.reichelt.de/Werkzeugkoffer-Sort-boxen/RAACO-1240-123/index.html?;ACTION=3;LA=2;ARTICLE=54481;GROUPID=576;SID=15y1uN2KwQAQ8AABHzSSEa4080dba486dd8558664528ab54d445a).
+
+The [Shackspace](http://www.shackspace.de) has built a very nice system, take a look at the [gallery](http://shackspace.de/gallery/index.php/Projekte/Magazinschrank)
+
+#### Other locations
+
+Feel free to add.
+
+### 
 
 ## Stock Levels
 
