@@ -13,6 +13,15 @@ We're looking for people who wish to test PartKeepr on non-MySQL databases. In g
 
 
 ## Raspberry Pi 3
-* Warming cache takes forever.
-  * Check your opcache settings
-  * move your cache to a ramdisk
+* Issue : During setup, Warming cache takes forever and then fail with "invalid respond from server.
+  * Check your opcache settings (below settings might work)
+    * opcache.enable=1
+    * opcache.interned_strings_buffer=16
+    * opcache.interned_strings_buffer=16
+    * opcache.max_accelerated_files=12000
+    * opcache.validate_timestamps=0
+    * opcache.revalidate_freq=0
+    * opcache.save_comments=1
+    * opcache.load_comments=1
+    * opcache.fast_shutdown=1
+    * move your cache to a ramdisk
