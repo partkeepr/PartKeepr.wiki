@@ -13,6 +13,7 @@ We're looking for people who wish to test PartKeepr on non-MySQL databases. In g
 
 
 ## Raspberry Pi 3
+Managed to install with lighttpd and mysql (( 2016-06-25)).
 * Issue : During setup, Warming cache takes forever and then fail with "invalid respond from server.
   * Check your opcache settings (below settings might work)
     * opcache.enable=1
