@@ -24,4 +24,5 @@ We're looking for people who wish to test PartKeepr on non-MySQL databases. In g
     * opcache.save_comments=1
     * opcache.load_comments=1
     * opcache.fast_shutdown=1
-    * move your cache to a ramdisk
+  * move your cache to a ramdisk
+    * symlink the cache directory to a ramdisk location
